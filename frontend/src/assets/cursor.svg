@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+  <!-- Dropshadow for better visibility -->
+  <filter id="shadow">
+    <feDropShadow dx="1" dy="1" stdDeviation="1" flood-opacity="0.5"/>
+  </filter>
+  
+  <g filter="url(#shadow)">
+    <!-- Main Tower Structure -->
+    <path d="M16 2L6 30H26L16 2Z" fill="white" stroke="black" stroke-width="1.5" stroke-linejoin="round"/>
+    
+    <!-- Cross bars -->
+    <path d="M13 10H19" stroke="black" stroke-width="1"/>
+    <path d="M11 18H21" stroke="black" stroke-width="1"/>
+    <path d="M9 25H23" stroke="black" stroke-width="1"/>
+    
+    <!-- Vertical definition -->
+    <path d="M16 2V10" stroke="black" stroke-width="1"/>
+    
+    <!-- Base arch -->
+    <path d="M10 30C10 30 12 27 16 27C20 27 22 30 22 30" stroke="black" stroke-width="1.5" fill="none"/>
+  </g>
+</svg>
